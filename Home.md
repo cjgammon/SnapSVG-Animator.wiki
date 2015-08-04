@@ -5,4 +5,4 @@ Areas under exploration:
 * [Getting Started](https://github.com/cjgammon/SnapSVG-Animator/wiki/Getting-Started)
 * [API](https://github.com/cjgammon/SnapSVG-Animator/wiki/API)
 * Scripting
-* Output Format
+* [Output Format](https://github.com/cjgammon/SnapSVG-Animator/wiki/Output-Format)

@@ -18,3 +18,5 @@ The advantage of doing it like this is it allows us to potentially re-use the ru
 Maybe have option to include Timeline Data inside of The Runtime js output as a variable? 
 
 The Component object could be exposed globally so we could instantiate it outside of require modules.
+
+JSON loaded and Component instantiated inside HTML to show example of how to edit and use outside of Require.

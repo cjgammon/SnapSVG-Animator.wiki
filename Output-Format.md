@@ -20,3 +20,5 @@ Maybe have option to include Timeline Data inside of The Runtime js output as a 
 The Component object could be exposed globally so we could instantiate it outside of require modules.
 
 JSON loaded and Component instantiated inside HTML to show example of how to edit and use outside of Require.
+
+At some point do we want to break dependence from Snap.svg and/or requirejs

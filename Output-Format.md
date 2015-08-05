@@ -22,3 +22,5 @@ The Component object could be exposed globally so we could instantiate it outsid
 JSON loaded and Component instantiated inside HTML to show example of how to edit and use outside of Require.
 
 At some point do we want to break dependence from Snap.svg and/or requirejs?
+
+**remove requirejs dependency, make simpler concatenation build system and make extendable plugin like system for rendering surfaces to easily swap out svg libraries or other**

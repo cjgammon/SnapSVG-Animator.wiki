@@ -2,25 +2,21 @@
 
 **HTML**  
 `[document name].html`  
-This is just a basic HTML file loading the scripts necessary for previewing.
+This is boilerplate HTML with an example for loading and running the files necessary to play the animation.
+
+**Renderer**  
+`vendor/snap.svg/snap.svg-min.js`
+Snap.svg is the rendering library we're using to draw SVG content.
 
 **Runtime**  
-`SnapSVGAnimator/js/*`  
-The Snap.svg javascript runtime, using requireJS modules. There is also potential minified output generated from Publish Settings.
+`SnapSVGAnimator.js`  
+The runtime javascript takes the timeline data and utilizes rendering library to draw and update content on the screen.
 
 **Timeline Data**  
 `[document name].json`  
-The timeline data representing the .fla, currently in JSON, may compress this more and potentially use other format to reduce file size.
+The timeline data, contains all relevant information describing the animation. Currently in JSON, may compress this more and potentially use other formats to reduce file size.
 
-The advantage of doing it like this is it allows us to potentially re-use the runtime for multiple animations. Re-using the 'Component' object, but passing the reference to the Timeline Data. The disadvantage is that the Timeline Data is separate from the Runtime requiring potentially multiple requests, (although if we refactor it to pass the Timeline Data as an object which is included in some earlier file then this may not be an issue).
+The advantage of doing it like this is it allows us to potentially re-use the runtime for multiple animations. Re-using the 'SVGAnim' object, but passing a parameter with new Timeline Data.
 
 ### Thoughts on improving output:
-Maybe have option to include Timeline Data inside of The Runtime js output as a variable? 
-
-The Component object could be exposed globally so we could instantiate it outside of require modules.
-
-JSON loaded and Component instantiated inside HTML to show example of how to edit and use outside of Require.
-
-At some point do we want to break dependence from Snap.svg and/or requirejs?
-
-**remove requirejs dependency, make simpler concatenation build system and make extendable plugin like system for rendering surfaces to easily swap out svg libraries or other**
+At some point do we want to break dependence from Snap.svg?

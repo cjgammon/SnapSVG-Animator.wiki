@@ -5,7 +5,7 @@
 This is boilerplate HTML with an example for loading and running the files necessary to play the animation.
 
 **Renderer**  
-`vendor/snap.svg/snap.svg-min.js`
+`vendor/snap.svg/snap.svg-min.js` 
 Snap.svg is the rendering library we're using to draw SVG content.
 
 **Runtime**  

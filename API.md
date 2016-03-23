@@ -2,24 +2,13 @@ Snap.SVG Animator leverages the Snap.SVG javascript library for accessing and dr
 
 ##SVGAnim
 **SVGAnim(json, width, height, fps)**  
-Initializes an animation.  
+Initializes a root animation.  
 `var _anim = new SVGAnim(json, 550, 400, 24);`
 
 **this**  
 In the context of a framescript this refers to the current timeline's movieclip object. Children can be referenced by their instance name on this object.
 
-**play()**  
-Play the current movieclip.
-
-**stop()**  
-Stop the current movieclip.
-
-**gotoAndPlay(frame)**  
-Go to defined frame number or label and continue to play.
-
-**gotoAndStop(frame)**  
-Go to defined frame number or label and stop.
-
+---
 **linkage**  
 `var mcTimeline = _anim.linkage.myMcLinkageName;` 
 
@@ -33,10 +22,23 @@ The Snap.svg surface. For leveraging Snap.svg API's.
 **resourceManager**  
 The resource manager. For access to assets.
 
+---
 ##MovieClip
 **MovieClip(timelineData, SnapSurface, resourceManager, name)**  
-Class for movieclip.  
+Class for movieclip. Can be initialized on the root animation instance.  
 `var myMC = new _anim.MovieClip(tl, _anim.s, _anim.resourceManager, name);`
+
+**play()**  
+Play the current movieclip.
+
+**stop()**  
+Stop the current movieclip.
+
+**gotoAndPlay(frame)**  
+Go to defined frame number or label and continue to play.
+
+**gotoAndStop(frame)**  
+Go to defined frame number or label and stop.
 
 **addChild(child)**  
 Adds a child to the movieclip.

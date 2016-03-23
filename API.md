@@ -31,13 +31,9 @@ Reference to the root movieclip of the animation.
 
 
 ##MovieClip
-
-**MovieClip(timelineData, SnapSurface, resourceManager, name)**
-
-Class for movieclip.
-
+**MovieClip(timelineData, SnapSurface, resourceManager, name)**  
+Class for movieclip.  
 `var myMC = new _anim.MovieClip(tl, _anim.s, _anim.resourceManager, name);`
 
-**addChild(child)**
-
+**addChild(child)**  
 Adds a child to the movieclip.

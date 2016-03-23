@@ -1,8 +1,10 @@
 Snap.SVG Animator leverages the Snap.SVG javascript library for accessing and drawing SVG content. You can leverage the entire Snap.SVG API found in their [docs](http://snapsvg.io/docs/) as well as the following API's which are specific to this plug in.
 
 ##SVGAnim
+This is the base animation object of an exported FLA.
+
 **SVGAnim(json, width, height, fps)**  
-Initializes a root animation.  
+Class for a root animation.  
 `var _anim = new SVGAnim(json, 550, 400, 24);`
 
 **this**  
@@ -41,3 +43,7 @@ Go to defined frame number or label and stop.
 
 **addChild(child)**  
 Adds a child to the movieclip.
+
+**el**  
+Reference to the Snap() element for the current movieclip. For providing easy access to manipulating movieclips with Snap.svg.    
+`introClip.el.transform('translate(100, 190)');`

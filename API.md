@@ -8,7 +8,6 @@ Initializes a root animation.
 **this**  
 In the context of a framescript this refers to the current timeline's movieclip object. Children can be referenced by their instance name on this object.
 
----
 **linkage**  
 `var mcTimeline = _anim.linkage.myMcLinkageName;` 
 

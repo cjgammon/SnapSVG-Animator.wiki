@@ -1,4 +1,8 @@
 **v1.2.2**  
+Added framescript support.
+Added linkage references and API for using external scripting.
+
+**v1.2.1**  
 Added a way for users to save ‘Publish Settings’.
 Added an option to “Overwrite HTML”
 

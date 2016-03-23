@@ -19,11 +19,11 @@ Go to defined frame number or label and continue to play.
 Go to defined frame number or label and stop.
 
 
-**linkage
+**linkage**
 
 `var mcTimeline = _anim.linkage.myMcLinkageName;`
 
-**mc
+**mc**
 
 Reference to the root movieclip of the animation. 
 
@@ -38,6 +38,6 @@ Class for movieclip.
 
 `var myMC = new _anim.MovieClip(tl, _anim.s, _anim.resourceManager, name);`
 
-**addChild(child)
+**addChild(child)**
 
 Adds a child to the movieclip.

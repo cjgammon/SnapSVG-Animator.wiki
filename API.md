@@ -11,6 +11,7 @@ Class for a root animation.
 In the context of a framescript this refers to the current timeline's movieclip object. Children can be referenced by their instance name on this object.
 
 **linkage**  
+The object containing all the exported movieclip references from the library.
 `var mcTimeline = _anim.linkage.myMcLinkageName;` 
 
 **mc**  

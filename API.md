@@ -4,7 +4,7 @@ Snap.SVG Animator leverages the Snap.SVG javascript library for accessing and dr
 This is the base animation object of an exported FLA.
 
 **SVGAnim(json, width, height, fps)**  
-Class for a root animation.  
+Class for a root animation.  Takes the JSON data exported from flash custom platform plugins, as well as width, height, and frames per second as parameters.
 `var _anim = new SVGAnim(json, 550, 400, 24);`
 
 **this**  

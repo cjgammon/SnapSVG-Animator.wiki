@@ -27,7 +27,7 @@ The resource manager. For access to assets.
 ---
 ##MovieClip
 **MovieClip(timelineData, SnapSurface, resourceManager, name)**  
-Class for movieclip. Can be initialized on the root animation instance.  
+Class for movieclip. Can be initialized on the root animation instance. See generated output for example.  
 `var myMC = new _anim.MovieClip(tl, _anim.s, _anim.resourceManager, name);`
 
 **play()**  

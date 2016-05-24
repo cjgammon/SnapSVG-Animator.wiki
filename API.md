@@ -42,22 +42,22 @@ Go to defined frame number or label and continue to play.
 **gotoAndStop(frame)**  
 Go to defined frame number or label and stop.
 
-**addChild(child)**  
+**addChild(child)**   
 Adds a child to the movieclip.
 
-**click(cb)**
+**click(cb)**  
 Snap element click handler forwarding
 
-**mouseover(cb)**
+**mouseover(cb)**  
 Snap element mouseover handler forwarding
 
-**mouseout(cb)**
+**mouseout(cb)**  
 Snap element mouseout handler forwarding
 
-**mousedown(cb)**
+**mousedown(cb)**  
 Snap element mousedown handler forwarding
 
-**mousemove(cb)**
+**mousemove(cb)**  
 Snap element mousemove handler forwarding
 
 **el**  

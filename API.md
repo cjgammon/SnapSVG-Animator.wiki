@@ -45,19 +45,19 @@ Go to defined frame number or label and stop.
 **addChild(child)**   
 Adds a child to the movieclip.
 
-**click(cb)**  
+**click(callback)**  
 Snap element click handler forwarding
 
-**mouseover(cb)**  
+**mouseover(callback)**  
 Snap element mouseover handler forwarding
 
-**mouseout(cb)**  
+**mouseout(callback)**  
 Snap element mouseout handler forwarding
 
-**mousedown(cb)**  
+**mousedown(callback)**  
 Snap element mousedown handler forwarding
 
-**mousemove(cb)**  
+**mousemove(callback)**  
 Snap element mousemove handler forwarding
 
 **el**  

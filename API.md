@@ -45,6 +45,21 @@ Go to defined frame number or label and stop.
 **addChild(child)**  
 Adds a child to the movieclip.
 
+**click(cb)**
+Snap element click handler forwarding
+
+**mouseover(cb)**
+Snap element mouseover handler forwarding
+
+**mouseout(cb)**
+Snap element mouseout handler forwarding
+
+**mousedown(cb)**
+Snap element mousedown handler forwarding
+
+**mousemove(cb)**
+Snap element mousemove handler forwarding
+
 **el**  
 Reference to the Snap() element for the current movieclip. For providing easy access to manipulating movieclips with Snap.svg.    
 `introClip.el.transform('translate(100, 190)');`

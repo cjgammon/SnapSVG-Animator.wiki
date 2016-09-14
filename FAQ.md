@@ -6,6 +6,7 @@ This can be achieved by accessing the node of the Snap.svg surface, through the 
 comp = new SVGAnim(json, width,height,fps);  
 container.appendChild(comp.s.node); 
 ```
-
+ 
+ 
 **Where is the SVG file? How do I send the animation to someone?**
 Snap.svg Animator uses SVG as the rendering engine (drawing), it does not generate an SVG file. Because of this it relies on javascript to dynamically draw SVG content at runtime. In order to send the animation to someone you'll need to send all required assets including the HTML and javascript generated when publishing.

@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 
-* **When I open the html file outside of Animate it is blank**  
+* **The HTML file is blank**  
 Due to browser security settings, and the fact that we are loading external javascript files, these files will not load on the local file system. It needs to be hosted on a server in order to render correctly in a browser.
 
 * **How do I append the SVG Element for an exported animation to a specific DOM node?**  

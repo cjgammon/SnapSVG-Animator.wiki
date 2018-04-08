@@ -1,6 +1,6 @@
 Snap.SVG Animator leverages the Snap.SVG javascript library for accessing and drawing SVG content. You can leverage the entire Snap.SVG API found in their [docs](http://snapsvg.io/docs/) as well as the following API's which are specific to this plug in.
 
-##SVGAnim
+## SVGAnim
 This is the base animation object of an exported FLA.
 
 **SVGAnim(json, width, height, fps)**  
@@ -25,7 +25,7 @@ The Snap.svg surface. For leveraging Snap.svg API's.
 The resource manager. For access to assets.
 
 ---
-##MovieClip
+## MovieClip
 **MovieClip(timelineData, SnapSurface, resourceManager, name)**  
 Class for movieclip. Can be initialized on the root animation instance. See generated output for example.  
 `var myMC = new _anim.MovieClip(tl, _anim.s, _anim.resourceManager, name);`
